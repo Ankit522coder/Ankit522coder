@@ -38,7 +38,7 @@
  
 I’m a B.Tech Computer Engineering student at Kurukshetra University (2027), based in Kaithal, Haryana. I build and deploy full-stack apps, with a focus on real-time communication, secure authentication and AI features.
  
-- 💼 Completed a 6-week Software Engineer internship at **Echelon Edge** (Jun–Jul 2026) · [Certificate](https://drive.google.com/file/d/1bSI4kTZQ3UbkoXE5yyBGXqLaxJumwpnx/view?usp=sharing)
+- 💼 Completed a 6-week Software Engineer internship at **Echelon Edge** (Jun–Jul 2026)
 - 🌱 Currently working on System Design, DSA in Java and production-grade web apps
 - 🎯 Open to **SDE / Software Developer** roles and internships
  
@@ -141,8 +141,8 @@ Property rentals with search, filters, reviews, image uploads and maps, built on
  
 ## `04` / Credentials
  
-- 🏅 [Data Structures & Algorithms](https://drive.google.com/file/d/1DWKFWXSJegfQAuESmMAULi2A4pBehILa/view) · Apna College
-- 🏅 [Full Stack Web Development](https://drive.google.com/file/d/12LjUuT5tvExsoF6JtiIukaxHD2YuyoLZ/view) · Apna College
+- 🏅 Data Structures & Algorithms
+- 🏅 Full Stack Web Development
 - 🤖 [AI Virtual Internship](https://drive.google.com/file/d/1ox0fNT32nZ7ArnhdthbeSUC7RzA7lzhr/view) · YBI Foundation
 - 🤖 Samsung Innovation Campus (AI) · 2026
 - 📊 [83.3% (50/60), rank 744](https://drive.google.com/file/d/1SK3SbqC7s9XiEEReTG6vHeVT5ztDch4M/view?usp=sharing) · Infotact Web Development Assessment, Sept 2026
